@@ -125,7 +125,7 @@ Tested on:
 
 ✅ UAD Software v9.x.x through v12.0.0
 
-✅ Intel & Apple Silcon
+✅ Intel & Apple Silicon
 
 (See below for instructions on updating to the latest UAD Plugins Tool)
 
