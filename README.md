@@ -353,7 +353,7 @@ Luckily, UAD Plugins Tool can now help find and remove any duplicates for these 
 📚 UAD Resources
 
 
-Latest UAD Software v12.1.1 (via UA Connect):
+Latest UAD Software (via UA Connect):
 ```
 https://www.uaudio.com/pages/download-ua-connect
 ```
